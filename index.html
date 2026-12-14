@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pig - Jeu de dés</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main>
+    <h1>Pig - Jeu de dés</h1>
+    <p>Premier joueur à 30 points.</p>
+    <section class="plateau">
+      <article id="joueur0" class="joueur actif">
+        <h2>Joueur 1</h2><p>Score : <strong id="score0">0</strong></p>
+        <p>Tour : <span id="tour0">0</span></p>
+      </article>
+      <article id="joueur1" class="joueur">
+        <h2>Joueur 2</h2><p>Score : <strong id="score1">0</strong></p>
+        <p>Tour : <span id="tour1">0</span></p>
+      </article>
+    </section>
+    <div id="de" aria-label="Résultat du dé">?</div>
+    <p id="message" aria-live="polite">Au joueur 1 de jouer.</p>
+    <div class="actions">
+      <button id="lancer">Lancer le dé</button>
+      <button id="conserver">Conserver</button>
+      <button id="rejouer">Rejouer</button>
+    </div>
+  </main>
+  <!-- Ajouter ici le script JavaScript à la dernière étape. -->
+</body>
+</html>
